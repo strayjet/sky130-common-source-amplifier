@@ -2,7 +2,7 @@
 
 A transistor-level common-source amplifier designed and simulated using the SKY130 process design kit (PDK), Xschem, and ngspice.
 
-This project is an introductory analog IC design exercise focused on MOSFET biasing, small-signal analysis, voltage gain, and frequency response. It serves as a foundation for a larger two-stage CMOS operational amplifier design.
+This project is an introductory analog IC design exercise focused on MOSFET biasing, small-signal analysis, voltage gain, and frequency response. It serves as a foundation for a larger amplifier designs.
 
 ## Table of Contents
 
@@ -140,38 +140,6 @@ This exercise provided practical experience with several fundamental analog IC d
 6. Capacitive loading and its influence on bandwidth.
 7. Verification of analytical estimates using SPICE simulations.
 
-## Project Status and Limitations
-
-This project is an introductory transistor-level schematic and simulation exercise.
-
-The following items have **not** been performed:
-
-- [ ] Custom transistor-level layout
-- [ ] Design Rule Check (DRC)
-- [ ] Layout Versus Schematic (LVS)
-- [ ] Parasitic extraction
-- [ ] Post-layout simulation
-- [ ] PVT corner analysis
-- [ ] Monte Carlo analysis
-- [ ] Noise characterization
-
-These items will be explored in subsequent analog IC design projects.
-
-## Future Work
-
-This common-source amplifier serves as a starting point for a more comprehensive analog IC design project:
-
-**Two-Stage CMOS Operational Amplifier using SKY130**
-
-Planned work includes:
-
-- Differential input stage
-- Current-mirror biasing
-- Active loads
-- Miller compensation
-- Stability analysis
-- Layout
-- Post-layout verification
 
 ## Repository Structure
 
@@ -189,5 +157,3 @@ Planned work includes:
 - [ngspice](https://ngspice.sourceforge.io/)
 
 ---
-
-*Designed and simulated as part of an ongoing exploration of full-custom analog CMOS IC design.*

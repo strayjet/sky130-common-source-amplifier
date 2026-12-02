@@ -49,7 +49,7 @@ The design process covers:
 
 ## Schematic
 
-![Common-source amplifier schematic](schematic/cs_amplifier.png)
+![Common-source amplifier schematic](schematics/cs_amplifier.png)
 
 The NMOS transistor operates in a common-source configuration. A drain resistor converts changes in drain current into output voltage variations. The output capacitor represents a capacitive load.
 
@@ -145,7 +145,7 @@ This exercise provided practical experience with several fundamental analog IC d
 
 ```text
 .
-├── schematic/     # Xschem schematic and exported image
+├── schematics/     # Xschem schematic and exported image
 ├── simulations/   # DC and AC simulation results
 └── docs/          # Design calculations and analysis
 ```

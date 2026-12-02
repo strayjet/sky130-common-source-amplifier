@@ -1,0 +1,22 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editor temporary files
+*~
+*.bak
+*.swp
+
+# Simulation outputs
+*.raw
+*.log
+*.dat
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local PDK and EDA environments
+.volare/

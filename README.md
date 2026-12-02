@@ -14,8 +14,6 @@ This project is an introductory analog IC design exercise focused on MOSFET bias
 - [Small-Signal Analysis](#small-signal-analysis)
 - [Frequency Response](#frequency-response)
 - [Design Insights](#design-insights)
-- [Project Status and Limitations](#project-status-and-limitations)
-- [Future Work](#future-work)
 - [Repository Structure](#repository-structure)
 - [Acknowledgements](#acknowledgements)
 
